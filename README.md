@@ -1,6 +1,7 @@
 
 # 💫 About Me:
-## About Me :<Final-year B.Tech CS (AI & ML) student at GM University, passionate about building socially impactful AI solutions. I specialize in multi-agent GenAI systems, NLP, and Graph Neural Networks — with hands-on experience across healthcare AI and business process automation. Former AI/ML Intern at Swavik, active GSSoC 2026 contributor, and 3x hackathon recognized. Currently seeking AI/ML internship opportunities.>🔭 Interning @Ultimez & @Swavik, building a drug-interaction risk detector<br>👯 Open to collaborating on AI/ML & full-stack open-source projects<br>👨‍🌾 Looking for help scaling multi-agent systems<br>🌱 Learning Java, System Design & advanced GenAI/LLM architectures<br>💬 Ask me about GenAI agents, NLP pipelines, or GNNs<br>⚡  4x National level hackathon recognized
+## About Me :Final-year B.Tech CS (AI & ML) student at GM University, passionate about building socially impactful AI solutions. I specialize in multi-agent GenAI systems, NLP, and Graph Neural Networks — with hands-on experience across healthcare AI and business process automation. Former AI/ML Intern at Swavik, active GSSoC 2026 contributor, and 3x hackathon recognized. Currently seeking AI/ML internship opportunities.
+🔭 Interning @Ultimez & @Swavik, building a drug-interaction risk detector<br>👯 Open to collaborating on AI/ML & full-stack open-source projects<br>👨‍🌾 Looking for help scaling multi-agent systems<br>🌱 Learning Java, System Design & advanced GenAI/LLM architectures<br>💬 Ask me about GenAI agents, NLP pipelines, or GNNs<br>⚡  4x National level hackathon recognized
 
 
 ## 🌐 Socials:
